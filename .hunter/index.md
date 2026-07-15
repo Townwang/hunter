@@ -13,10 +13,7 @@ hero:
       text: 🥇开源人
       link: https://mp.weixin.qq.com/s/CR8SXflDvw6qzer1r0HbAA
     - theme: alt
-      text: 🥈软件人
-      link: https://mp.weixin.qq.com/s/rwVjkNjG_qRdcLHZQFYebg
-    - theme: alt
-      text: 🥉软件学
+      text: 🥈软件学
       link: https://mp.weixin.qq.com/s/6j8_as4mV4I5isPf2Z9qmw
   image:
     src: /ape.svg
